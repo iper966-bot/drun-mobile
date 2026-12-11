@@ -1,0 +1,6 @@
+{
+  "appId": "com.drun.messenger",
+  "appName": "Друн",
+  "webDir": "www",
+  "server": { "url": "https://drun-bur.serveousercontent.com" }
+}
