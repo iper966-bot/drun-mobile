@@ -20,6 +20,10 @@ jobs:
           java-version: 21
       - run: npm install
       - run: npx cap add android
+      - name: Generate launcher icons from assets/
+        run: |
+          npm install --no-save @capacitor/assets
+          npx capacitor-assets generate --android --iconBackgroundColor '#6528B2' --iconBackgroundColorDark '#6528B2'
       - name: Mirror for Maven Central (429 workaround)
         run: |
           mkdir -p ~/.gradle/init.d
